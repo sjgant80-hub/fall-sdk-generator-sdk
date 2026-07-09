@@ -1,0 +1,24 @@
+{
+  "name": "@ai-native-solutions/fall-sdk-generator-sdk",
+  "version": "1.0.0",
+  "description": "fall-sdk-generator SDK · sovereign single-file library extracted from fall-sdk-generator/index.html",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": ["src", "docs", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/",
+    "smoke": "node examples/smoke.js"
+  },
+  "keywords": ["fall-sdk-generator", "sdk", "sovereign", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fall-sdk-generator-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/fall-sdk-generator-sdk/",
+  "publishConfig": {
+    "access": "public"
+  }
+}
